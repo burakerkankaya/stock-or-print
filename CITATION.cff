@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the underlying paper."
+title: "stock-or-print: an open decision framework for spare parts under supply disruption with additive manufacturing"
+version: 0.1.0
+date-released: 2026-11-30
+license: MIT
+authors:
+  - family-names: Kaya
+    given-names: Burak Erkan
+references:
+  - type: article
+    title: "Optimum utilization of on-demand manufacturing and laser polishing in existence of supply disruption risk"
+    authors:
+      - family-names: Ulutan
+        given-names: Durul
+      - family-names: İşler
+        given-names: Zülal
+      - family-names: Kaya
+        given-names: Burak Erkan
+      - family-names: Hekimoğlu
+        given-names: Mustafa
+    journal: "Manufacturing Letters"
+    volume: 33
+    start: 17
+    end: 28
+    year: 2022
+    doi: "10.1016/j.mfglet.2022.07.011"

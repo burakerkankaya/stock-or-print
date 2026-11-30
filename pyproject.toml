@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-or-print"
+version = "0.1.0"
+description = "Open decision framework for spare parts under supply disruption with additive manufacturing"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Burak Erkan Kaya"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools]
+packages = ["stock_or_print"]
